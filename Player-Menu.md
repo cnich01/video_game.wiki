@@ -1,30 +1,30 @@
 # Inventory
 > ## Active Gear
->> This section is still under development.
+> This section is still under development.
 > ## Backpack
->> This section is still under development.
+> This section is still under development.
 
 # Skills
 > ## Active Skills
->> This section is still under development.
+> This section is still under development.
 > ## Passive Skills
->> This section is still under development.
+> This section is still under development.
 
 # Journal
 > ## Quests
->> This section is still under development.
+> This section is still under development.
 > ## Lore
->> This section is still under development.
+> This section is still under development.
 > ## Collections
->> This section is still under development.
+> This section is still under development.
 
 # Map
-> This section is still under development.
+This section is still under development.
 
 # Menu
 > ## Settings
 >> ### Gameplay
->>> This section is still under development.
+>> This section is still under development.
 >> ### Controls
 >>> All Controls are able to be custom-mapped by the player for both keyboard/mouse and controller support. The following is a list of default mappings.
 >>> #### Movement
@@ -64,15 +64,15 @@
 >>>> **Keyboard/Mouse:** _RIGHT CLICK_ <br>
 >>>> **Controller:** _Y/△_
 >> ### Video 
->>> This section is still under development.
+>> This section is still under development.
 >> ### Audio
->>> This section is still under development.
+>> This section is still under development.
 > ## Save
->> This section is still under development.
+> This section is still under development.
 > ## Load
->> This section is still under development.
+> This section is still under development.
 > ## Exit to Main Menu
->> This section is still under development.
+> This section is still under development.
 > ## Exit to Desktop
->> This section is still under development.
+> This section is still under development.
 
