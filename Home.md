@@ -1,1 +1,3 @@
-Welcome to the video_game wiki!
+# Welcome to the video_game wiki!
+
+Currently, this project is just a culmination of various mechanics that I would like to see in a game. The plot and details are still being worked out, but I am always open to any suggestions you may have! 
