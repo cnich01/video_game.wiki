@@ -43,6 +43,9 @@ This is the map of teh world that player is exploring in. The map will have fog-
 >>> #### Crouch
 >>>> **Keyboard/Mouse:** _LEFT CONTROL_ <br>
 >>>> **Controller:** _LEFT JOYSTICK (BUTTON)_
+>>> #### Interact
+>>>> **Keyboard/Mouse:** _E_ <br>
+>>>> **Controller:** _B/○_
 >>> #### Hotbar Selection
 >>>> **Keyboard/Mouse:** _0-9 and SCROLL WHEEL_ <br>
 >>>> **Controller:** _LEFT/RIGHT BUMPER_
