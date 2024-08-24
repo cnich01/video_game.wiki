@@ -1,11 +1,41 @@
 # Foraging
-This section is still under development.
+* Twigs
+* Berries
+* Plant Fiber
+* Rocks
+* Branches
+* Mushrooms
+* Flowers
+* Nuts
+* Fruit
+* Sap
+* Tar
+* Pearls
 
 # Farming
-This section is still under development.
+> ## Fruit
+> * Orchards
+> * Berry Bushes
+> ## Vegetables
+> ## Grains
+> * Wheat
+> * Rice
+> * Barley
+> ## Tools
+> * Fertilizer
+> * Compost Bin
+> * Tappers
+> * Sprinklers
+> * Water Can
+> ## Misc
+> * Nut trees
 
 # Mining
-This section is still under development.
+> ## Stones
+> * Stone
+> ## Gems
+> ## Metals
+> * Iron
 
 # Logging
 This section is still under development.
