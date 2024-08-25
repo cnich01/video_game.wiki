@@ -46,6 +46,9 @@ This is the map of teh world that player is exploring in. The map will have fog-
 >>> #### Interact
 >>>> **Keyboard/Mouse:** _E_ <br>
 >>>> **Controller:** _B/○_
+>>> #### Drop Item
+>>>> **Keyboard/Mouse:** _Q_ <br>
+>>>> **Controller:** _DOWN D-PAD_
 >>> #### Hotbar Selection
 >>>> **Keyboard/Mouse:** _0-9 and SCROLL WHEEL_ <br>
 >>>> **Controller:** _LEFT/RIGHT BUMPER_
