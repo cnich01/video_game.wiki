@@ -118,3 +118,13 @@
 > This section is still under development.
 > ## Quests
 > This section is still under development.
+
+# Haunted Forest
+> ## Resources
+> This section is still under development.
+> ## Animals
+> This section is still under development.
+> ## Enemies
+> This section is still under development.
+> ## Quests
+> This section is still under development.
